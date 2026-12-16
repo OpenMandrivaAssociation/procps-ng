@@ -6,7 +6,7 @@
 
 Summary:	Utilities for monitoring your system and processes on your system
 Name:		procps-ng
-Version:	4.0.6
+Version:	4.0.8
 Release:	1
 License:	GPLv2+
 Group:		Monitoring
